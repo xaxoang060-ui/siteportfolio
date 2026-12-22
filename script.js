@@ -46,7 +46,7 @@ form.addEventListener('submit', (event) => {
   }
 
   // Укажите свой настоящий адрес в константе ниже перед публикацией.
-  const recipient = 'YOUR_EMAIL@example.com';
+  const recipient = 'xaxaoang060@gmail.com';
   if (recipient === 'YOUR_EMAIL@example.com') {
     status.textContent = 'Проверка пройдена. Для отправки замените YOUR_EMAIL@example.com в файле script.js на свой адрес.';
     status.classList.add('success');
